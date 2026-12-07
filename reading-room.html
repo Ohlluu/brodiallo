@@ -20,7 +20,6 @@
     <nav class="nav" id="nav" aria-label="Primary">
         <a href="shows.html">Shows</a>
         <a href="reading-room.html" aria-current="page" class="nav-section">Reading Room</a>
-        <a href="dispatch.html">Dispatch</a>
         <a href="community.html">Community</a>
         <a href="index.html#about">About</a>
         <a class="nav-support" href="index.html#support">Support</a>
@@ -29,29 +28,83 @@
 </header>
 
 <main id="main">
-<section class="band"><div class="wrap prose">
-      <h1 class="page-title">Pan-African Reading Room</h1>
-      <p class="standfirst">Books, authors, and conversations on Pan-African history and politics.</p>
-    </div></section>
-<section class="band band--tint"><div class="wrap editorial-grid">
-  <article><h2 class="sechead__title">Current Reading</h2><p>The next selection and meeting dates for the online and in-person book club are to be announced.</p></article>
-  <article><h2 class="sechead__title">From the library</h2><p class="tag">From the archive · Book review</p>
-<h3 class="story__title">Black-on-Black Violence</h3>
-<p>Amos N. Wilson</p><a class="textlink" href="https://www.patreon.com/diallokenyatta/posts/black-on-black-52174187">See Diallo’s review on Patreon</a></article>
+<section class="band reading-room"><div class="wrap reading-wrap">
+  <h1 class="page-title">Pan-African Reading Room</h1>
+  <p class="standfirst">Find a book by subject or see what the book club could read next.</p>
+  <section class="current-reading" aria-labelledby="current-title">
+    <h2 class="story__title" id="current-title">Current reading</h2>
+    <article class="book-item">
+      <img class="book-cover" src="assets/books/rodney.jpg" alt="Cover of How Europe Underdeveloped Africa" width="320" height="480">
+      <div>
+        <p class="tag">Sample book club selection</p>
+        <h3 class="story__title">How Europe Underdeveloped Africa</h3>
+        <p class="book-author">Walter Rodney</p>
+        <p><strong>Why read it?</strong> See how colonial economies were built to extract wealth and how that history shapes the present.</p>
+      </div>
+    </article>
+    <div class="book-club"><p><strong>Online and in-person book club</strong></p><p>Sample discussion question. Who gains when an economy is built around exports? Meeting dates are to be announced.</p></div>
+  </section>
+  <section class="library" aria-labelledby="library-title">
+    <h2 class="sechead__title" id="library-title">Library</h2>
+    <p class="meta">Open a shelf to see its sample selection.</p>
+    <details class="book-shelf">
+      <summary>History</summary>
+      <article class="book-item">
+      <img class="book-cover" src="assets/books/rodney.jpg" alt="Cover of How Europe Underdeveloped Africa" width="320" height="480" loading="lazy">
+      <div>
+        <h3 class="story__title">How Europe Underdeveloped Africa</h3>
+        <p class="book-author">Walter Rodney</p>
+        <p><strong>Why read it?</strong> See how colonial economies were built to extract wealth and how that history shapes the present.</p>
+      </div>
+    </article>
+    </details>
+    <details class="book-shelf">
+      <summary>Authors</summary>
+      <article class="book-item">
+      <img class="book-cover" src="assets/books/wilson.jpg" alt="Cover of Black-on-Black Violence" width="320" height="480" loading="lazy">
+      <div>
+        <h3 class="story__title">Black-on-Black Violence</h3>
+        <p class="book-author">Amos N. Wilson</p>
+        <p><strong>Why read it?</strong> Read Wilson’s account of how institutions and social conditions shape violence, then compare it with Diallo’s review.</p>
+        <a class="textlink" href="https://www.patreon.com/diallokenyatta/posts/black-on-black-52174187">See Diallo’s review</a>
+      </div>
+    </article>
+    </details>
+    <details class="book-shelf">
+      <summary>Biographies</summary>
+      <article class="book-item">
+      <img class="book-cover" src="assets/books/malcolm.jpg" alt="Cover of The Autobiography of Malcolm X" width="320" height="480" loading="lazy">
+      <div>
+        <h3 class="story__title">The Autobiography of Malcolm X</h3>
+        <p class="book-author">Malcolm X, as told to Alex Haley</p>
+        <p><strong>Why read it?</strong> Follow the changes in Malcolm’s political thinking through the major turning points of his life.</p>
+      </div>
+    </article>
+    </details>
+    <details class="book-shelf">
+      <summary>Politics</summary>
+      <article class="book-item">
+      <img class="book-cover" src="assets/books/fanon.jpg" alt="Cover of The Wretched of the Earth" width="320" height="480" loading="lazy">
+      <div>
+        <h3 class="story__title">The Wretched of the Earth</h3>
+        <p class="book-author">Frantz Fanon</p>
+        <p><strong>Why read it?</strong> Consider what political independence can change and what colonialism leaves behind.</p>
+      </div>
+    </article>
+    </details>
+    <details class="book-shelf">
+      <summary>Guerrilla Warfare</summary>
+      <article class="book-item">
+      <img class="book-cover" src="assets/books/cabral.jpg" alt="Cover of Unity and Struggle" width="320" height="480" loading="lazy">
+      <div>
+        <h3 class="story__title">Unity and Struggle</h3>
+        <p class="book-author">Amílcar Cabral</p>
+        <p><strong>Why read it?</strong> Read Cabral’s speeches and writings for their historical perspective on culture and independence in Guinea-Bissau.</p>
+      </div>
+    </article>
+    </details>
+  </section>
 </div></section>
-<section class="band"><div class="wrap">
-  <h2 class="sechead__title">Browse the library</h2>
-  <ul class="library-topics">
-    <li>History</li><li>Authors</li><li>Biographies</li><li>Politics</li><li>Guerrilla Warfare</li>
-  </ul>
-</div></section>
-<section class="band"><div class="wrap"><h2 class="sechead__title">Reading shelf</h2><p class="meta">Sample content for the site preview.</p><div class="content-grid"><article class="content-card"><p class="tag">History · Sample pick</p><h3 class="story__title">How Europe Underdeveloped Africa</h3><p>Walter Rodney. A reading group could open with his account of how colonial economies were shaped and who benefited.</p></article>
-<article class="content-card"><p class="tag">Political thought · Sample pick</p><h3 class="story__title">The Wretched of the Earth</h3><p>Frantz Fanon. A discussion could focus on the transition from colonial rule and what political independence can deliver.</p></article>
-<article class="content-card"><p class="tag">Biography · Sample pick</p><h3 class="story__title">The Autobiography of Malcolm X</h3><p>Malcolm X and Alex Haley. Read for the evolution of Malcolm’s political thinking across different stages of his life.</p></article>
-<article class="content-card"><p class="tag">Authors · Sample profile</p><h3 class="story__title">Amos N. Wilson</h3><p>Pair a short author profile with Diallo’s review and a discussion about the relationship between psychology, institutions, and power.</p><a class="textlink" href="https://www.patreon.com/diallokenyatta/posts/black-on-black-52174187">See Diallo’s book review</a></article>
-<article class="content-card"><p class="tag">Book club · Sample agenda</p><h3 class="story__title">Reading together</h3><p>Open with a chapter recap, discuss one passage in small groups, and end with a question for the next meeting. Dates and location to be confirmed.</p></article>
-<article class="content-card"><p class="tag">History · Sample topic</p><h3 class="story__title">Anti-colonial movements</h3><p>This shelf could bring together historical accounts of guerrilla warfare and its political consequences.</p></article>
-</div></div></section>
 </main>
 
 <footer class="footer" id="contact">
