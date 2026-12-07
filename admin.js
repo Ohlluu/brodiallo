@@ -14,6 +14,19 @@
     'Site settings': { categories: ['About / Mission', 'Contact', 'Socials', 'Patreon', 'Apps', 'Gifts / Wishlist', 'Merch'] }
   };
 
+  const examples = [
+    {"section": "Homepage", "category": "", "title": "Featured broadcast update", "body": "Feature Diallo’s broadcast and add a short introduction to the question it raises.", "credit": "", "link": "", "current": false},
+    {"section": "Shows & episodes", "category": "The Bro. Diallo Show", "title": "Why Does Oppression Continue?", "body": "Add a short episode summary, then include the YouTube link.", "credit": "", "link": "https://www.youtube.com/watch?v=hZIRpJYOtXs", "current": false},
+    {"section": "Dispatch", "category": "Article", "title": "Notes from the reading table", "body": "Share a passage and pose one question for the next discussion.", "credit": "", "link": "", "current": false},
+    {"section": "Reading Room", "category": "History", "title": "How Europe Underdeveloped Africa", "body": "Prompt for discussion: Who benefits from the economic arrangements Rodney describes?", "credit": "Walter Rodney", "link": "", "current": true},
+    {"section": "African World Order", "category": "Media Apparatus", "title": "Dispatch from the network", "body": "Introduce a contributor and link readers to their broadcast.", "credit": "", "link": "", "current": false},
+    {"section": "Community", "category": "", "title": "Sample community partner", "body": "Add a description and the group’s confirmed public contact information.", "credit": "", "link": "", "current": false},
+    {"section": "Calendar", "category": "Online", "title": "Online book club discussion", "body": "Add the selected chapters, session time, and meeting link once confirmed.", "credit": "", "link": "", "current": false},
+    {"section": "Registered Race Offenders", "category": "Companies", "title": "Fictional company entry", "body": "Example only. A completed entry would identify the documented event, sources, and relevant dates.", "credit": "", "link": "", "current": false},
+    {"section": "SEP", "category": "", "title": "Sample SEP overview", "body": "Add Diallo’s description of the project and an example of how it is used.", "credit": "", "link": "", "current": false},
+    {"section": "Site settings", "category": "About / Mission", "title": "Pan-African ideology, analysis, and advocacy", "body": "Use this space for the site mission and an introduction to Diallo’s work.", "credit": "", "link": "", "current": false}
+  ];
+
   const storageKey = 'brodiallo.admin.drafts.v1';
   const form = document.getElementById('draft-form');
   const fields = form.elements;
@@ -102,14 +115,14 @@
 
   function showDraft(draft) {
     form.reset();
-    activeId = draft ? draft.id : null;
+    activeId = draft?.id ?? null;
     if (draft) fields.section.value = draft.section;
     updateFields();
     if (draft) {
       for (const name of ['category', 'title', 'credit', 'body', 'link']) fields[name].value = draft[name];
       fields.current.checked = draft.current;
     }
-    deleteButton.hidden = !draft;
+    deleteButton.hidden = !activeId;
     status.textContent = '';
     setPreview(false);
     renderList();
@@ -124,6 +137,17 @@
       return '';
     }
   }
+
+  const exampleList = document.getElementById('example-list');
+  examples.forEach((example) => {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = example.section;
+    button.addEventListener('click', () => openDraft(example));
+    item.append(button);
+    exampleList.append(item);
+  });
 
   fields.section.replaceChildren(...Object.keys(sections).map((name) => new Option(name)));
   updateFields();

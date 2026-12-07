@@ -181,3 +181,13 @@ p:last-child { margin-bottom: 0; }
   .admin-layout, .admin-fields { grid-template-columns: 1fr; }
   .admin-layout aside { border-right: 0; border-bottom: 1px solid var(--line); padding-right: 0; }
 }
+
+.content-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 22px; }
+.content-card { padding: clamp(16px, 2vw, 28px); border: 1px solid var(--line); border-top: 3px solid var(--accent); background: var(--tint); }
+.content-card .story__title { font-size: clamp(1.45rem, 2vw, 2.15rem); }
+.sechead__title + .meta { margin-top: 8px; }
+.admin-examples { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 14px; }
+.admin-examples summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 760px) {
+  .content-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+}
