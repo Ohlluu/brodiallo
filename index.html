@@ -7,128 +7,158 @@
 <meta name="description" content="Independent Pan-African media. History, politics, culture, and the ongoing struggle for justice. Home of The Bro. Diallo Show and The Rational Radicals.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
 
-<!-- ============ MASTHEAD ============ -->
-<header class="masthead" id="masthead">
-  <div class="utility">
-    <div class="wrap utility__inner">
-      <span class="utility__tag">A Pan-African Perspective</span>
-      <div class="utility__right">
-        <a class="live" href="https://www.youtube.com/@DialloKenyatta/streams">Live on YouTube</a>
-        <nav class="social" aria-label="Social media">
-          <a href="https://www.youtube.com/@DialloKenyatta" aria-label="YouTube">YT</a>
-          <a href="https://www.instagram.com/brodialloshow/" aria-label="Instagram">IG</a>
-          <a href="https://x.com/diallokenyatta" aria-label="X">X</a>
-          <a href="https://www.facebook.com/brodiallokenyatta/" aria-label="Facebook">FB</a>
-        </nav>
-      </div>
-    </div>
-  </div>
-
-  <div class="wrap nameplate">
-    <a href="index.html" class="nameplate__word">Diallo Kenyatta</a>
-    <p class="nameplate__sub">History · Politics · Culture · The Struggle for Justice</p>
-  </div>
-
-  <div class="navbar">
-    <div class="wrap navbar__inner">
-      <a href="index.html" class="navbar__mini">Diallo Kenyatta</a>
-      <nav class="nav" id="nav" aria-label="Primary">
-        <a href="index.html" aria-current="page" class="is-active">Home</a>
+<header class="masthead">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-current="page">Diallo Kenyatta</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
         <a href="shows.html">Shows</a>
         <a href="reading-room.html">Reading Room</a>
         <a href="dispatch.html">Dispatch</a>
         <a href="community.html">Community</a>
         <a href="index.html#about">About</a>
-        <a href="index.html#support">Support</a>
-      </nav>
-      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+        <a class="nav-support" href="index.html#support">Support</a>
+    </nav>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero wrap">
-  <div class="hero__text">
-    <p class="kicker"><span class="kicker__rule"></span>Featured video</p>
-    <h1 class="hero__title">Why Does Oppression Continue?</h1>
-    <p class="standfirst">Independent Pan-African media covering history, politics, culture, and Black liberation.</p>
-    <div class="hero__actions">
-      <a class="btn" href="why-oppression-continues.html">Watch the video</a>
-      <a class="btn btn--ghost" href="shows.html#archive">Browse episodes</a>
+<section class="hero">
+  <div class="wrap">
+    <div class="show-mast">
+      <h1>The Bro. Diallo Show</h1>
+      <p>History, politics, and culture from a radical Pan-African perspective.</p>
     </div>
+    <article class="lead">
+      <a class="feature-image" href="why-oppression-continues.html" aria-label="Watch Why Does Oppression Continue?">
+        <img src="https://i.ytimg.com/vi/hZIRpJYOtXs/hqdefault.jpg" width="480" height="360" fetchpriority="high" alt="">
+      </a>
+      <div class="lead-copy">
+        <p class="eyebrow">Featured broadcast</p>
+        <h2>Why Does Oppression Continue?</h2>
+        <p>Diallo takes up a question at the heart of the struggle for Black liberation.</p>
+        <a class="btn" href="why-oppression-continues.html">Watch episode</a>
+      </div>
+    </article>
   </div>
-  <figure class="hero__media">
-    <a class="thumb thumb--lg" href="why-oppression-continues.html" aria-label="Watch Why Does Oppression Continue?">
-      <img src="https://i.ytimg.com/vi/hZIRpJYOtXs/hqdefault.jpg" alt="" fetchpriority="high">
-      <span class="thumb__play" aria-hidden="true"></span>
-    </a>
-  </figure>
 </section>
 
-<section class="band band--tint">
-  <div class="wrap editorial-grid">
-    <article>
-      <h2 class="sechead__title">Reading Room</h2>
-      <p>Explore books and reviews from the show. The next book club selection is to be announced.</p>
-      <a class="textlink" href="reading-room.html">Explore the Reading Room</a>
-    </article>
-    <article>
-      <h2 class="sechead__title">Live broadcasts</h2>
-      <p>Watch live and join the conversation on YouTube.</p>
-      <a class="textlink" href="https://www.youtube.com/@DialloKenyatta/streams">See upcoming streams</a>
-    </article>
+<section class="band start-here" aria-labelledby="start-title">
+  <div class="wrap">
+    <div class="sechead">
+      <h2 class="sechead__title" id="start-title">Start here</h2>
+      <a class="textlink" href="shows.html#archive">Episode archive</a>
+    </div>
+    <div class="episode-grid">
+      <article>
+        <a class="episode-card" href="cosplaying-oppression.html">
+          <img src="https://i.ytimg.com/vi/xEY2Rcxikek/hqdefault.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Rational Radicals</p>
+          <h3 class="story__title">Cosplaying Oppression</h3>
+        </a>
+      </article>
+      <article>
+        <a class="episode-card" href="war-in-the-usa.html">
+          <img src="https://i.ytimg.com/vi/LGbUz9j6yeU/hqdefault.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Rational Radicals</p>
+          <h3 class="story__title">War in the USA: Class, Civil, or Race?</h3>
+        </a>
+      </article>
+      <article>
+        <a class="episode-card" href="dispatch.html#birds-eye-view">
+          <span class="episode-art">Bird’s Eye<br>View</span>
+          <p class="tag">Dispatch · With Seun Kuti</p>
+          <h3 class="story__title">Bird’s Eye View</h3>
+        </a>
+      </article>
+    </div>
   </div>
 </section>
+
+<div class="live-strip">
+  <div class="wrap">
+    <p><strong>Keep up with the show</strong></p>
+    <a href="https://www.youtube.com/@DialloKenyatta/videos">Recent broadcasts</a>
+    <a href="https://www.youtube.com/@DialloKenyatta/streams">Live on YouTube</a>
+  </div>
+</div>
 
 <section class="band" id="shows">
   <div class="wrap">
-    <div class="sechead"><h2 class="sechead__title">Shows</h2><span class="sechead__rule"></span></div>
+    <div class="sechead">
+      <h2 class="sechead__title">The shows</h2>
+      <a class="textlink" href="shows.html#archive">Episode archive</a>
+    </div>
     <div class="shows">
-      <article class="show show--a">
-        <h3 class="show__name">The Bro. Diallo Show</h3>
-        <p class="show__dek">History, politics, and culture from a radical Pan-African perspective, with interviews, debates, and audience Q&amp;A.</p>
-        <a class="textlink" href="shows.html?show=bro-diallo#archive">Browse episodes</a>
+      <article class="show">
+        <p class="eyebrow">Interviews, debates &amp; audience Q&amp;A</p>
+        <h3>The Bro. Diallo Show</h3>
+        <p>History, politics, and culture from a radical Pan-African perspective.</p>
+        <a class="textlink" href="shows.html?show=bro-diallo#archive">Browse Bro. Diallo episodes</a>
       </article>
-      <article class="show show--b">
-        <h3 class="show__name">The Rational Radicals</h3>
-        <p class="show__dek">Bro. Diallo and Skipp Coon discuss class, politics, and organizing.</p>
-        <a class="textlink" href="shows.html?show=rational-radicals#archive">Browse episodes</a>
+      <article class="show">
+        <p class="eyebrow">With Bro. Diallo &amp; Skipp Coon</p>
+        <h3>The Rational Radicals</h3>
+        <p>Conversations about class, political strategy, and organizing.</p>
+        <a class="textlink" href="shows.html?show=rational-radicals#archive">Browse Rational Radicals episodes</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="band band--tint" id="about">
-  <div class="wrap prose">
-    <p class="kicker"><span class="kicker__rule"></span>About</p>
-    <h2 class="about__title">Pan-African ideology, analysis, and advocacy</h2>
-    <p>Diallo Kenyatta is an organizer who lives and works on Chicago’s South Side. His independent media work brings a radical Pan-African perspective to history, politics, culture, and the struggle for justice.</p>
-    <p>The Bro. Diallo Show brings political and artistic voices into conversation through interviews, debates, audience calls, music, and poetry.</p>
+<section class="band band--tint">
+  <div class="wrap explore-grid">
+    <article class="library-feature">
+      <h2 class="sechead__title">Pan-African Reading Room</h2>
+      <p>Start with Diallo’s review of Amos N. Wilson’s <em>Black-on-Black Violence</em>.</p>
+      <a class="btn" href="reading-room.html">Enter the Reading Room</a>
+    </article>
+    <div class="explore-links">
+      <article>
+        <h2 class="story__title">Dispatch</h2>
+        <p>Commentary and clips, including Diallo’s <em>Bird’s Eye View</em> collaboration with Seun Kuti.</p>
+        <a class="textlink" href="dispatch.html">Read the Dispatch</a>
+      </article>
+      <article>
+        <h2 class="story__title">Community</h2>
+        <p>Find Pan-African organizing resources and upcoming broadcasts.</p>
+        <a class="textlink" href="community.html">Explore community resources</a>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="band" id="support">
-  <div class="wrap editorial-grid">
-    <article>
+<section class="band" id="about">
+  <div class="wrap mission">
+    <div>
+      <p class="eyebrow">About Diallo Kenyatta</p>
+      <h2 class="sechead__title">Pan-African ideology, analysis, and advocacy</h2>
+    </div>
+    <div>
+      <p>Diallo Kenyatta is an organizer who lives and works on Chicago’s South Side. His independent media work covers history, politics, culture, and the struggle for justice.</p>
+      <p>The Bro. Diallo Show brings political and artistic voices into conversation through interviews, debates, audience calls, music, and poetry.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band support" id="support">
+  <div class="wrap mission">
+    <div>
       <h2 class="sechead__title">Support the show</h2>
       <p>Membership helps fund independent research and production.</p>
-      <a class="textlink" href="https://www.patreon.com/diallokenyatta">Join on Patreon</a>
-    </article>
-    <article>
-      <h2 class="sechead__title">Merch</h2>
-      <p>Find merchandise through African World Order.</p>
-      <a class="textlink" href="https://africanworldorder.com/">Visit African World Order</a>
-    </article>
+    </div>
+    <div class="hero__actions">
+      <a class="btn" href="https://www.patreon.com/diallokenyatta">Join on Patreon</a>
+      <a class="btn btn--ghost" href="https://africanworldorder.com/">African World Order merch</a>
+    </div>
   </div>
 </section>
 </main>
@@ -137,7 +167,7 @@
   <div class="wrap">
     <div class="footer__bottom">
       <div>
-        <p class="footer__word">Diallo Kenyatta</p>
+        <a href="index.html" class="brand">Diallo Kenyatta</a>
         <a href="mailto:info@diallokenyatta.com">info@diallokenyatta.com</a>
       </div>
       <nav class="social social--foot" aria-label="Social media">

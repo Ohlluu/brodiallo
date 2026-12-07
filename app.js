@@ -1,29 +1,30 @@
-/* Mobile nav toggle + sticky masthead condense */
+/* Collapse the navigation on small screens when JavaScript is available. */
 (function () {
   var burger = document.getElementById('burger');
   var nav = document.getElementById('nav');
-  var navbar = document.querySelector('.navbar');
+  var header = burger.closest('header');
 
+  function setOpen(open) {
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  }
+
+  header.classList.add('has-menu');
+  burger.hidden = false;
   burger.addEventListener('click', function () {
-    var open = nav.classList.toggle('is-open');
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    setOpen(burger.getAttribute('aria-expanded') !== 'true');
   });
 
-  // close the menu after tapping a link
-  nav.addEventListener('click', function (e) {
-    if (e.target.tagName === 'A') {
-      nav.classList.remove('is-open');
-      burger.setAttribute('aria-expanded', 'false');
+  nav.addEventListener('click', function (event) {
+    if (event.target.closest('a')) setOpen(false);
+  });
+
+  header.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+      setOpen(false);
+      burger.focus();
     }
   });
-
-  // reveal the small wordmark once the nameplate scrolls past
-  var sentinel = document.querySelector('.nameplate');
-  if ('IntersectionObserver' in window && sentinel) {
-    new IntersectionObserver(function (entries) {
-      navbar.classList.toggle('is-stuck', !entries[0].isIntersecting);
-    }, { threshold: 0 }).observe(sentinel);
-  }
 })();
 
 /* Filter the archive while keeping episode links available without JavaScript. */
