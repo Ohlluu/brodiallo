@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Diallo Kenyatta</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Independent Pan-African media. History, politics, culture, and the ongoing struggle for justice. Home of The Bro. Diallo Show and The Rational Radicals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">Diallo Kenyatta</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+    <nav class="nav" id="nav" aria-label="Primary">
+        <a href="shows.html">Shows</a>
+        <a href="reading-room.html">Reading Room</a>
+        <a href="dispatch.html">Dispatch</a>
+        <a href="community.html">Community</a>
+        <a href="index.html#about">About</a>
+        <a class="nav-support" href="index.html#support">Support</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="band">
+  <div class="wrap">
+    <h1 class="page-title">Site admin</h1>
+    <p class="standfirst">Draft and preview updates for DialloKenyatta.com.</p>
+    <p class="admin-notice">Drafts are saved in this browser. Live publishing requires a connected publishing backend.</p>
+    <noscript><p>Enable JavaScript to use the editor.</p></noscript>
+    <div class="admin-layout" id="admin-editor" hidden>
+      <aside aria-labelledby="draft-heading">
+        <h2 class="story__title" id="draft-heading">Local drafts</h2>
+        <button class="btn btn--ghost" id="new-draft" type="button">New draft</button>
+        <ul id="draft-list" class="draft-list"></ul>
+      </aside>
+      <div>
+        <form id="draft-form" class="draft-form">
+          <div class="admin-fields">
+            <label>Section
+              <select name="section" id="draft-section"></select>
+            </label>
+            <label>Title
+              <input name="title" required maxlength="200">
+            </label>
+          </div>
+          <div class="admin-fields">
+            <label id="category-label">Category
+              <select name="category" id="draft-category"></select>
+            </label>
+            <label id="credit-label"><span id="credit-caption">Byline</span>
+              <input name="credit" maxlength="200">
+            </label>
+          </div>
+          <label>Content
+            <textarea name="body" rows="9"></textarea>
+          </label>
+          <label><span id="link-caption">Related link</span>
+            <input name="link" type="url" placeholder="https://">
+          </label>
+          <label id="current-label" class="admin-check" hidden>
+            <input name="current" type="checkbox"> Mark as current reading
+          </label>
+          <div class="admin-actions">
+            <button class="btn" type="submit">Save draft</button>
+            <button class="btn btn--ghost" id="preview-draft" type="button" aria-controls="draft-preview" aria-expanded="false">Preview draft</button>
+            <button class="btn btn--ghost" id="delete-draft" type="button" hidden>Delete draft</button>
+          </div>
+        </form>
+        <p id="draft-status" class="meta" role="status"></p>
+        <section id="draft-preview" class="draft-preview" aria-label="Draft preview" hidden>
+          <p class="eyebrow" id="preview-meta"></p>
+          <h2 class="sechead__title" id="preview-title"></h2>
+          <p id="preview-credit"></p>
+          <p id="preview-body"></p>
+          <a class="textlink" id="preview-link" rel="noopener noreferrer">Open referenced link</a>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <div class="footer__bottom">
+      <div>
+        <a href="index.html" class="brand">Diallo Kenyatta</a>
+        <a href="mailto:info@diallokenyatta.com">info@diallokenyatta.com</a>
+      </div>
+      <nav class="social social--foot" aria-label="Social media">
+        <a href="https://www.youtube.com/@DialloKenyatta">YouTube</a>
+        <a href="https://www.instagram.com/brodialloshow/">Instagram</a>
+        <a href="https://x.com/diallokenyatta">X</a>
+        <a href="https://www.facebook.com/brodiallokenyatta/">Facebook</a>
+      </nav>
+    </div>
+    <div class="footer-admin"><a href="admin.html" aria-current="page">Admin</a></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
