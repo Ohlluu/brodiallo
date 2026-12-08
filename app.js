@@ -68,3 +68,17 @@
   show.addEventListener('change', filterEpisodes);
   filterEpisodes();
 })();
+
+/* Reveal an expandable section reached from a saved link. */
+(function () {
+  function revealSection() {
+    var section = document.getElementById(window.location.hash.slice(1));
+    if (section && section.tagName === 'DETAILS' && !section.open) {
+      section.open = true;
+      section.scrollIntoView();
+    }
+  }
+
+  revealSection();
+  window.addEventListener('hashchange', revealSection);
+})();
