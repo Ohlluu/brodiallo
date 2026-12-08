@@ -131,8 +131,7 @@ p:last-child { margin-bottom: 0; }
 .episode-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 36px); }
 .episode-card { display: block; text-decoration: none; }
 .episode-card:hover h3 { text-decoration: underline; }
-.episode-card img, .episode-art { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--tint); }
-.episode-art { display: grid; align-content: center; text-align: center; background: var(--accent); color: var(--paper); font: italic clamp(2rem, 4.2vw, 4rem)/.9 var(--display); }
+.episode-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--tint); }
 .episode-card .tag { margin-top: 12px; }
 .live-strip { background: var(--tint); }
 .live-strip .wrap { justify-content: flex-start; gap: 8px 24px; }
@@ -208,3 +207,22 @@ p:last-child { margin-bottom: 0; }
 .community-list p { margin-top: 3px; }
 
 .project-example { padding: 0 18px 18px; }
+
+/* Compact typography and image-first show cards */
+.page-title { font-size: clamp(2.25rem, 4vw, 3.7rem); }
+.sechead__title { font-size: clamp(1.9rem, 3vw, 2.8rem); }
+.story__title, .show h3 { font-size: clamp(1.3rem, 2vw, 1.8rem); }
+.hero .show-mast h1 { font-size: clamp(2.65rem, 6.2vw, 5.7rem); }
+.lead-copy h2 { font-size: clamp(2rem, 3.8vw, 3.65rem); }
+.visual-archive .archive-entry { border: 0; padding: 0; }
+.visual-archive { row-gap: 26px; }
+#archive > .sechead { align-items: center; }
+#archive > .sechead .page-title { margin-bottom: 0; }
+.older-episodes { margin-top: 26px; }
+.older-episodes summary { cursor: pointer; font-weight: 600; }
+.draft-form fieldset { min-width: 0; border: 1px solid var(--line); padding: 12px; }
+.draft-form fieldset > * + * { margin-top: 8px; }
+.draft-preview .book-item { grid-template-columns: minmax(65px, 120px) minmax(0, 1fr); }
+@media (min-width: 540px) and (max-width: 850px) {
+  .visual-archive { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

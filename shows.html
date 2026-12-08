@@ -18,6 +18,7 @@
     <a class="brand" href="index.html">Diallo Kenyatta</a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
     <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
         <a href="shows.html" aria-current="page" class="nav-section">Shows</a>
         <a href="reading-room.html">Reading Room</a>
         <a href="community.html">Community</a>
@@ -27,56 +28,63 @@
   </div>
 </header>
 
-<main id="main">
-<section class="band"><div class="wrap prose">
+<main id="main" class="band">
+  <div class="wrap" id="archive">
+    <div class="sechead">
       <h1 class="page-title">Shows</h1>
-      <p class="standfirst">Watch The Bro. Diallo Show and The Rational Radicals.</p>
-    </div></section>
-<section class="band band--tint" id="archive">
-  <div class="wrap">
-    <div class="sechead"><h2 class="sechead__title">Episode archive</h2><span class="sechead__rule"></span></div>
+      <a class="btn" href="https://www.youtube.com/@DialloKenyatta/streams">Live on YouTube</a>
+    </div>
     <form class="archive-controls" id="archive-controls" role="search" hidden>
-      <div><label for="episode-query">Search episodes</label><input id="episode-query" type="search" placeholder="Title, topic, or host"></div>
+      <div><label for="episode-query">Search episodes</label><input id="episode-query" type="search" placeholder="Search titles"></div>
       <div><label for="episode-show">Show</label><select id="episode-show"><option value="">All shows</option><option value="bro-diallo">The Bro. Diallo Show</option><option value="rational-radicals">The Rational Radicals</option></select></div>
     </form>
     <p id="archive-status" class="meta" role="status"></p>
-    <div class="editorial-grid">
+    <div class="episode-grid visual-archive">
       <article class="archive-entry" data-show="bro-diallo">
-        <p class="tag">The Bro. Diallo Show</p>
-        <h3 class="story__title"><a href="why-oppression-continues.html">Why Does Oppression Continue?</a></h3>
-        <p class="meta">Politics · Black liberation</p>
+        <a class="episode-card" href="why-oppression-continues.html">
+          <img src="assets/episodes/hZIRpJYOtXs.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Bro. Diallo Show</p>
+          <h2 class="story__title">Why Does Oppression Continue?</h2>
+        </a>
       </article>
       <article class="archive-entry" data-show="bro-diallo">
-        <p class="tag">The Bro. Diallo Show</p>
-        <h3 class="story__title"><a href="mentacide.html">Dr. Umar is a Symptom, Mentacide is the Disease</a></h3>
-        <p class="meta">Season 7 · Episode 14</p>
+        <a class="episode-card" href="https://www.youtube.com/watch?v=V7abCkgI--U">
+          <img src="assets/episodes/V7abCkgI--U.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Bro. Diallo Show</p>
+          <h2 class="story__title">We Have No Friends.</h2>
+        </a>
       </article>
       <article class="archive-entry" data-show="bro-diallo">
-        <p class="tag">The Bro. Diallo Show</p>
-        <h3 class="story__title"><a href="we-sick-boss.html">We Sick Boss?</a></h3>
-        <p class="meta">Season 7 · Episode 13</p>
+        <a class="episode-card" href="https://www.youtube.com/watch?v=X_3LbyK2xqI">
+          <img src="assets/episodes/X_3LbyK2xqI.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Bro. Diallo Show</p>
+          <h2 class="story__title">Money Talks, Jesus Walks: Black Cultural Collapse</h2>
+        </a>
       </article>
       <article class="archive-entry" data-show="rational-radicals">
-        <p class="tag">The Rational Radicals</p>
-        <h3 class="story__title"><a href="cosplaying-oppression.html">Cosplaying Oppression</a></h3>
-        <p class="meta">Bro. Diallo &amp; Skipp Coon</p>
+        <a class="episode-card" href="cosplaying-oppression.html">
+          <img src="assets/episodes/xEY2Rcxikek.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Rational Radicals</p>
+          <h2 class="story__title">Cosplaying Oppression</h2>
+        </a>
       </article>
       <article class="archive-entry" data-show="rational-radicals">
-        <p class="tag">The Rational Radicals</p>
-        <h3 class="story__title"><a href="war-in-the-usa.html">War in the USA: Class, Civil, or Race?</a></h3>
-        <p class="meta">Class · Bro. Diallo &amp; Skipp Coon</p>
+        <a class="episode-card" href="war-in-the-usa.html">
+          <img src="assets/episodes/LGbUz9j6yeU.jpg" width="480" height="360" loading="lazy" alt="">
+          <p class="tag">The Rational Radicals</p>
+          <h2 class="story__title">War in the USA: Class, Civil, or Race?</h2>
+        </a>
       </article>
     </div>
-    <div class="hero__actions">
-      <a class="btn" href="https://www.youtube.com/@DialloKenyatta/streams">Live on YouTube</a>
-      <a class="btn btn--ghost" href="https://www.patreon.com/diallokenyatta/sitemap">More from the Patreon archive</a>
-    </div>
+    <details class="older-episodes">
+      <summary>Older audio episodes</summary>
+      <ul>
+        <li><a href="mentacide.html">Dr. Umar is a Symptom, Mentacide is the Disease</a></li>
+        <li><a href="we-sick-boss.html">We Sick Boss?</a></li>
+        <li><a href="https://www.patreon.com/diallokenyatta/sitemap">Full Patreon archive</a></li>
+      </ul>
+    </details>
   </div>
-</section>
-<section class="band"><div class="wrap"><h2 class="sechead__title">Ways to follow the shows</h2><div class="content-grid"><article class="content-card"><p class="tag">Full episodes</p><h3 class="story__title">The Bro. Diallo Show</h3><p>Watch commentary, interviews, and audience conversations.</p><a class="textlink" href="shows.html?show=bro-diallo#archive">Browse episodes</a></article>
-<article class="content-card"><p class="tag">Political discussion</p><h3 class="story__title">The Rational Radicals</h3><p>Explore discussions with Diallo and Skipp Coon.</p><a class="textlink" href="shows.html?show=rational-radicals#archive">Browse episodes</a></article>
-<article class="content-card"><p class="tag">Broadcasts</p><h3 class="story__title">Watch live</h3><p>Open the channel’s streams tab for scheduled and past broadcasts.</p><a class="textlink" href="https://www.youtube.com/@DialloKenyatta/streams">Visit YouTube</a></article>
-</div></div></section>
 </main>
 
 <footer class="footer" id="contact">

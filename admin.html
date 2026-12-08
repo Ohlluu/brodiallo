@@ -20,6 +20,7 @@
     <a class="brand" href="index.html">Diallo Kenyatta</a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
     <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
         <a href="shows.html">Shows</a>
         <a href="reading-room.html">Reading Room</a>
         <a href="community.html">Community</a>
@@ -40,7 +41,7 @@
         <h2 class="story__title" id="draft-heading">Local drafts</h2>
         <button class="btn btn--ghost" id="new-draft" type="button">New draft</button>
         <ul id="draft-list" class="draft-list"></ul>
-        <details class="admin-examples" open>
+        <details class="admin-examples">
           <summary>Example drafts</summary>
           <ul id="example-list" class="draft-list"></ul>
         </details>
@@ -63,12 +64,23 @@
               <input name="credit" maxlength="200">
             </label>
           </div>
-          <label>Content
-            <textarea name="body" rows="9"></textarea>
+          <label><span id="body-caption">Content</span>
+            <textarea name="body" rows="5"></textarea>
           </label>
           <label><span id="link-caption">Related link</span>
             <input name="link" type="url" placeholder="https://">
           </label>
+          <fieldset id="cover-fields" hidden>
+            <legend>Book cover</legend>
+            <label>Image file (JPEG, PNG, or WebP)
+              <input name="coverFile" type="file" accept="image/jpeg,image/png,image/webp">
+            </label>
+            <label>Or use an image URL
+              <input name="coverUrl" type="url" placeholder="https://">
+            </label>
+            <p id="cover-status" class="meta"></p>
+            <button class="btn btn--ghost" id="remove-cover" type="button" hidden>Remove cover</button>
+          </fieldset>
           <label id="current-label" class="admin-check" hidden>
             <input name="current" type="checkbox"> Mark as current reading
           </label>
@@ -81,10 +93,15 @@
         <p id="draft-status" class="meta" role="status"></p>
         <section id="draft-preview" class="draft-preview" aria-label="Draft preview" hidden>
           <p class="eyebrow" id="preview-meta"></p>
-          <h2 class="sechead__title" id="preview-title"></h2>
-          <p id="preview-credit"></p>
-          <p id="preview-body"></p>
-          <a class="textlink" id="preview-link" rel="noopener noreferrer">Open referenced link</a>
+          <article id="preview-card">
+            <img class="book-cover" id="preview-cover" width="320" height="480" alt="" hidden>
+            <div>
+              <h2 class="story__title" id="preview-title"></h2>
+              <p class="book-author" id="preview-credit"></p>
+              <p id="preview-description"><strong id="preview-reason" hidden>Why read it? </strong><span id="preview-body"></span></p>
+              <a class="textlink" id="preview-link" rel="noopener noreferrer">Open referenced link</a>
+            </div>
+          </article>
         </section>
       </div>
     </div>
